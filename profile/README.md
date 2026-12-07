@@ -1,12 +1,5 @@
 <div align="center">
-
-# CragSoftware Team
-
-<img width="668" height="288" alt="CragSoftware Team" src="https://github.com/user-attachments/assets/056328ec-850c-44b0-a662-02d33c0f56eb" />
-
----
-We build simple, reliable software for real businesses.
-
+<img width="849" height="228" alt="Screenshot 2026-12-07 at 11 35 31" src="https://github.com/user-attachments/assets/b2a568c4-f186-41e5-88e2-515714342a97" />
 </div>
 
 <!--
